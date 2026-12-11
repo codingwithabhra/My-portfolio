@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Abhra Patra</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navbar -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">&lt;/&gt;</span>
+                <span>abhra<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html" aria-current="page">About</a>
+                <a class="nav-link active" href="projects.html">Projects</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+
+                <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+                    <span class="theme-icon">☼</span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO SECTION -->
+        <section class="projects-hero">
+            <div class="container">
+
+                <div class="hero-content reveal">
+
+                    <span class="section-label">
+                        MY PORTFOLIO
+                    </span>
+
+                    <h1>
+                        My Creative
+                        <span class="gradient-text">Projects</span>
+                    </h1>
+
+                    <p>
+                        Explore some of the projects I've built using
+                        modern web technologies. From responsive
+                        interfaces to full-stack applications,
+                        each project represents my passion for
+                        creating meaningful digital experiences.
+                    </p>
+
+                    <a href="#projectGallery" class="primary-btn">
+                        Explore Projects <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-decoration decoration-one"></div>
+                <div class="hero-decoration decoration-two"></div>
+
+            </div>
+        </section>
+
+        <!-- PROJECT STATISTICS -->
+        <section class="project-stats">
+            <div class="container stats-grid">
+
+                <article class="stat-card reveal">
+                    <h2>03<span>+</span></h2>
+                    <p>Featured Projects</p>
+                </article>
+
+                <article class="stat-card reveal">
+                    <h2>08<span>+</span></h2>
+                    <p>Technologies Used</p>
+                </article>
+
+                <article class="stat-card reveal">
+                    <h2>100<span>%</span></h2>
+                    <p>Passion for Learning</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PROJECT GALLERY -->
+        <section class="projects-section" id="projectGallery">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        WHAT I'VE BUILT
+                    </span>
+
+                    <h2>
+                        Featured <span class="gradient-text">Work</span>
+                    </h2>
+
+                    <p>
+                        A collection of applications demonstrating
+                        my frontend and full-stack development skills.
+                    </p>
+
+                </div>
+
+
+                <!-- PROJECT FILTERS -->
+
+                <div class="filter-container reveal" role="group" aria-label="Filter projects by category">
+
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">
+                        All Projects
+                    </button>
+
+                    <button class="filter-btn" data-filter="ecommerce" aria-pressed="false">
+                        E-Commerce
+                    </button>
+
+                    <button class="filter-btn" data-filter="crm" aria-pressed="false">
+                        CRM
+                    </button>
+
+                    <button class="filter-btn" data-filter="productivity" aria-pressed="false">
+                        Productivity
+                    </button>
+
+                </div>
+
+
+                <!-- PROJECT CARDS -->
+
+                <div class="projects-grid" id="projectsGrid">
+
+
+                    <!-- PROJECT 1: MOBIMART -->
+
+                    <article class="project-card reveal" data-category="ecommerce">
+
+                        <div class="project-image">
+
+                            <img src="assets/images/mobimart.png"
+                                alt="MobiMart smartphone e-commerce website screenshot" loading="lazy">
+
+                            <span class="project-number">01</span>
+
+                            <div class="image-overlay">
+                                <a href="https://github.com/codingwithabhra/MobiMart" target="_blank"
+                                    rel="noopener noreferrer" aria-label="View MobiMart source code">
+                                    View Source ↗
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                <span>E-Commerce</span>
+                                <span class="project-status">Full Stack</span>
+                            </div>
+
+                            <h3>MobiMart</h3>
+
+                            <p>
+                                A full-stack smartphone e-commerce
+                                application featuring product listings,
+                                product variants, shopping cart and
+                                user authentication.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/codingwithabhra/MobiMart" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>⌘</span> GitHub Repository ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2: LEADFLOW CRM -->
+
+                    <article class="project-card reveal" data-category="crm">
+
+                        <div class="project-image">
+
+                            <img src="assets/images/leadflow.png"
+                                alt="LeadFlow CRM sales management dashboard screenshot" loading="lazy">
+
+                            <span class="project-number">02</span>
+
+                            <div class="image-overlay">
+                                <a href="https://github.com/codingwithabhra/LeadFlow" target="_blank"
+                                    rel="noopener noreferrer" aria-label="View LeadFlow source code">
+                                    View Source ↗
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                <span>CRM Dashboard</span>
+                                <span class="project-status">Full Stack</span>
+                            </div>
+
+                            <h3>LeadFlow CRM</h3>
+
+                            <p>
+                                A sales management CRM application
+                                designed to manage leads, track sales
+                                progress, organize agents and visualize
+                                business performance.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/codingwithabhra/LeadFlow" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>⌘</span> GitHub Repository ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3: TASKFORGE -->
+
+                    <article class="project-card reveal" data-category="productivity">
+
+                        <div class="project-image">
+
+                            <img src="assets/images/taskforge.png"
+                                alt="TaskForge task management application screenshot" loading="lazy">
+
+                            <span class="project-number">03</span>
+
+                            <div class="image-overlay">
+                                <a href="https://github.com/codingwithabhra/taskforge" target="_blank"
+                                    rel="noopener noreferrer" aria-label="View TaskForge source code">
+                                    View Source ↗
+                                </a>
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                <span>Productivity</span>
+                                <span class="project-status">Full Stack</span>
+                            </div>
+
+                            <h3>TaskForge</h3>
+
+                            <p>
+                                A task management application built
+                                to organize tasks and improve productivity
+                                through a clean interface and
+                                user authentication.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/codingwithabhra/taskforge" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span>⌘</span> GitHub Repository ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <p class="no-projects" id="noProjects" hidden>
+                    No projects found in this category.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="project-cta">
+            <div class="container">
+
+                <div class="cta-content reveal">
+
+                    <span class="section-label">
+                        HAVE A PROJECT IN MIND?
+                    </span>
+
+                    <h2>
+                        Let's Build Something
+                        <span class="gradient-text">Amazing Together.</span>
+                    </h2>
+
+                    <p>
+                        I'm always interested in exploring new
+                        opportunities, collaborating on projects
+                        and learning new technologies.
+                    </p>
+
+                    <a href="contact.html" class="primary-btn">
+                        Let's Connect <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand" href="index.html"><span class="brand-mark"
+                    aria-hidden="true">&lt;/&gt;</span><span>abhra<span class="brand-dot">.</span></span></a>
+            <p>Designed &amp; built with curiosity by Abhra Patra.</p>
+            <div class="footer-links"><a href="about.html">About</a><a href="projects.html">Projects</a><a
+                    href="contact.html">Contact</a><a href="https://github.com/codingwithabhra" target="_blank"
+                    rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Abhra Patra. All rights
+                reserved.</span><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

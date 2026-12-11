@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhra Patra | Frontend Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#index.html" aria-label="Abhra Patra home">
+                <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>abhra<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a class="nav-link active" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="projects.html">Projects</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <span class="theme-icon" aria-hidden="true">☼</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!--HERO SECTION-->
+        <section class="hero section container" aria-labelledby="hero-title">
+            <!--LEFT SIDE-->
+            <div class="hero-copy reveal">
+                <div class="availability"><span class="status-dot"></span> Available for opportunities</div>
+                <p class="eyebrow">HELLO I'M</p>
+                <h1 id="hero-title">Abhra Patra<span class="hero-period">.</span></h1>
+                <h2>Frontend Developer <span class="muted-role">& MERN Stack Developer</span></h2>
+                <p class="hero-description">
+                    I build clean, responsive and user-friendly web experiences.
+                    I enjoy turning ideas into functional interfaces and solving
+                    real-world problems with modern web technologies.
+                </p>
+
+                <!--connecting pages-->
+                <div class="hero-actions">
+                    <a class="button button-primary" href="projects.html">Explore my work<span
+                            aria-hidden="true">↗</span></a>
+                    <a class="button button-outline" href="contact.html">Let's talk<span aria-hidden="true">→</span></a>
+                </div>
+
+                <!--SOCIAL ICONS-->
+                <div class="social-row" aria-label="Social profiles">
+                    <a class="social-link" href="https://github.com/codingwithabhra" target="_blank"
+                        rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a class="social-link" href="https://www.linkedin.com/in/abhrapatra/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-square-linkedin"></i>
+                    </a>
+                    <a class="social-link" href="mailto:abhra.patra.dev@gmail.com" aria-label="Send email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!--RIGHT SIDE-->
+            <div class="hero-visual reveal" aria-label="Decorative developer workspace illustration">
+
+                <div class="portrait-halo"></div>
+
+                <div class="portrait-frame">
+                    <img src="assets/images/profile-image.png" alt="Portrait of Abhra Patra" class="profile-image">
+                </div>
+
+                <div class="float-card float-card-top">
+                    <span class="float-icon">✦</span>
+                    <span>
+                        <strong>Creative</strong>
+                        <small>Problem solver</small>
+                    </span>
+                </div>
+
+                <div class="float-card float-card-bottom">
+                    <span class="react-symbol">⚛</span>
+                    <span>
+                        <strong>MERN Stack</strong>
+                        <small>Web development</small>
+                    </span>
+                </div>
+
+            </div>
+            <a href=""></a>
+        </section>
+
+        <!--ABOUT-ME SECTION-->
+        <section class="intro-section section" id="intro" aria-labelledby="intro-title">
+            <div class="container intro-grid">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2 id="intro-title">Building for the web,<br><span class="gradient-text">with purpose.</span></h2>
+                </div>
+                <div class="intro-copy reveal">
+                    <p>I'm a developer who enjoys creating thoughtful digital experiences — from polished interfaces to
+                        the
+                        functionality behind them. I focus on writing maintainable code, learning continuously and
+                        making every
+                        interaction feel intuitive.</p>
+                    <a class="text-link" href="about.html">More about me <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <div class="container value-grid">
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="fa-solid fa-code"></i></span>
+                    <h3>Clean Code</h3>
+                    <p>Readable, organized and maintainable code that is easier to build on.</p>
+                </article>
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="fa-solid fa-picture-in-picture"></i></span>
+                    <h3>Responsive Design</h3>
+                    <p>Interfaces designed to work smoothly across screen sizes.</p>
+                </article>
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="fa-solid fa-users-viewfinder"></i></span>
+                    <h3>User Focused</h3>
+                    <p>Simple, accessible experiences that put people first.</p>
+                </article>
+            </div>
+        </section>
+
+        <!--SKILLS SECTION-->
+        <section class="skill-section section container" aria-labelledby="skills-title">
+            <div class="section-topline reveal">
+                <div>
+                    <p class="eyebrow">MY TOOLKIT</p>
+                    <h2 class="skills-title">Technologies I work with<span class="hero-period">.</span></h2>
+                </div>
+                <a class="text-link" href="about.html#skills">View all skills <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-chip reveal">
+                    <span class="skill-badge html-badge">5</span>
+                    <span>
+                        <strong>HTML5</strong>
+                        <small>Structure</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge css-badge">3</span>
+                    <span>
+                        <strong>CSS3</strong>
+                        <small>Styling</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge js-badge">JS</span>
+                    <span>
+                        <strong>JavaScript</strong>
+                        <small>Interactivity</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge react-badge">⚛</span>
+                    <span>
+                        <strong>React.js</strong>
+                        <small>Frontend</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge node-badge">N</span>
+                    <span>
+                        <strong>Node.js</strong>
+                        <small>Backend</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge express-badge">Ex</span>
+                    <span>
+                        <strong>Express.js</strong>
+                        <small>Structure</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge mongo-badge">M</span>
+                    <span>
+                        <strong>MongoDB</strong>
+                        <small>Database</small>
+                    </span>
+                </div>
+                <div class="skill-chip reveal">
+                    <span class="skill-badge git-badge">⌁</span>
+                    <span>
+                        <strong>Git & Github</strong>
+                        <small>Version control</small>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!--PROJECTS SECTION-->
+        <section class="projects-section section" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-topline reveal">
+                    <div>
+                        <p class="eyebrow">SELECTED WORK</p>
+                        <h2 id="projects-title">A few things I've built<span class="hero-period">.</span></h2>
+                        <p class="section-subtitle">A selection of projects where I turn concepts into working products.
+                        </p>
+                    </div>
+                    <a class="button button-outline desktop-only" href="projects.html">
+                        All projects
+                        <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card reveal">
+                        <div class="project-art">
+                            <div class="project-image-card">
+                                <img src="https://res.cloudinary.com/dajxlecl6/image/upload/v1793692078/MobiMart_Multi-Device_Shopping_Showcase_r30nyn.png"
+                                    alt="mobimart-image">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>MobiMart <span>(e-commerce)</span></h3>
+                            </div>
+                            <p>A smartphone shopping platform with product browsing, variants and cart functionality.
+                            </p>
+                            <div class="tag-row">
+                                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art">
+                            <div class="project-image-card">
+                                <img src="https://res.cloudinary.com/dajxlecl6/image/upload/v1793788307/TaskForge_Multi-Device_Workspace_Showcase_i2hppb.png"
+                                    alt="mobimart-image">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>TaskForge <span>(Task Management)</span></h3>
+                            </div>
+                            <p>A task management application focused on organizing work and keeping daily goals clear.
+                            </p>
+                            <div class="tag-row">
+                                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art">
+                            <div class="project-image-card">
+                                <img src="https://res.cloudinary.com/dajxlecl6/image/upload/v1793689526/LeadFlow_Dashboard_Across_Devices_2_t8cc1o.png"
+                                    alt="mobimart-image">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-title-row">
+                                <h3>LeadFlow CRM <span>(Lead Management)</span></h3>
+                            </div>
+                            <p>A sales management dashboard to organize leads, track progress and simplify workflows.
+                            </p>
+                            <div class="tag-row">
+                                <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="mobile-project-link">
+                    <a class="button button-outline" href="projects.html">
+                        Explore all projects
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--CTA SECTION-->
+        <section class="cta-section section container reveal" aria-labelledby="cta-title">
+            <div class="cta-orb"></div>
+            <div>
+                <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+                <h2 id="cta-title">Let's build something<br><span class="gradient-text">meaningful together.</span></h2>
+                <p>I'm always interested in learning, collaborating and taking on new challenges.</p>
+            </div>
+            <a class="button button-primary" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand" href="index.html"><span class="brand-mark"
+                    aria-hidden="true">&lt;/&gt;</span><span>abhra<span class="brand-dot">.</span></span></a>
+            <p>Designed &amp; built with curiosity by Abhra Patra.</p>
+            <div class="footer-links"><a href="about.html">About</a><a href="projects.html">Projects</a><a
+                    href="contact.html">Contact</a><a href="https://github.com/codingwithabhra" target="_blank"
+                    rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Abhra Patra. All rights
+                reserved.</span><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

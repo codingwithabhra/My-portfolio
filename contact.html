@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhra Patra | Frontend Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#index.html" aria-label="Abhra Patra home">
+                <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>abhra<span class="brand-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a class="nav-link" href="index.html">Home</a>            
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="projects.html">Projects</a>
+                <a class="nav-link active" href="contact.html">Contact</a>
+                <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <span class="theme-icon" aria-hidden="true">☼</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="contact-page">
+        <section class="contact-section container" aria-labelledby="contact-title">
+            <div class="contact-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1 id="contact-title">Let's start a <span class="gradient-text">conversation.</span></h1>
+                <p class="contact-lead">Have a project in mind, an opportunity to share, or just want to connect? I'd be
+                    happy to hear from you.</p>
+            </div>
+
+            <div class="contact-layout">
+                <aside class="contact-aside" aria-label="Contact information">
+                    <div class="contact-aside-intro"><span class="contact-icon" aria-hidden="true">✉</span>
+                        <h2>Let's talk</h2>
+                        <p>The best way to reach me is by email. You can also find me on GitHub and LinkedIn.</p>
+                    </div>
+                    <a class="contact-detail" href="mailto:abhra.patra.dev@gmail.com"><span class="detail-icon"
+                            aria-hidden="true">＠</span><span><small>Email
+                                me</small><strong>abhra.patra.dev@gmail.com</strong></span><span class="detail-arrow"
+                            aria-hidden="true">↗</span></a>
+                    <a class="contact-detail" href="https://github.com/codingwithabhra" target="_blank"
+                        rel="noopener noreferrer"><span class="detail-icon"
+                            aria-hidden="true">⌘</span><span><small>GitHub</small><strong>github.com/codingwithabhra</strong></span><span
+                            class="detail-arrow" aria-hidden="true">↗</span></a>
+                    <a class="contact-detail" href="https://www.linkedin.com/in/abhra-patra-4127521ba/" target="_blank"
+                        rel="noopener noreferrer"><span class="detail-icon"
+                            aria-hidden="true">in</span><span><small>LinkedIn</small><strong>Connect
+                                professionally</strong></span><span class="detail-arrow" aria-hidden="true">↗</span></a>
+                    <div class="contact-availability"><span class="status-dot"></span> Open to opportunities and
+                        collaboration</div>
+                </aside>
+
+                <section class="contact-form-card" aria-labelledby="form-title">
+                    <div class="form-heading">
+                        <h2 id="form-title">Send me a message</h2>
+                        <p>Complete the form and your email app will open with the message ready to send.</p>
+                    </div>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-field"><label for="name">Your name</label><input id="name" name="name"
+                                    type="text" placeholder="e.g. Rahul Sharma" autocomplete="name" required></div>
+                            <div class="form-field"><label for="email">Email address</label><input id="email"
+                                    name="email" type="email" placeholder="you@example.com" autocomplete="email"
+                                    required></div>
+                        </div>
+                        <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject"
+                                type="text" placeholder="What would you like to discuss?" required></div>
+                        <div class="form-field"><label for="message">Your message</label><textarea id="message"
+                                name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button class="button button-primary send-button" type="submit">Prepare email <span
+                                aria-hidden="true">↗</span></button>
+                        <p class="form-note" id="form-note" role="status" aria-live="polite">This form opens your
+                            default email application. It does not store or send your details to a server.</p>
+                    </form>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand" href="index.html"><span class="brand-mark"
+                    aria-hidden="true">&lt;/&gt;</span><span>abhra<span class="brand-dot">.</span></span></a>
+            <p>Designed &amp; built with curiosity by Abhra Patra.</p>
+            <div class="footer-links"><a href="about.html">About</a><a href="projects.html">Projects</a><a
+                    href="contact.html">Contact</a><a href="https://github.com/codingwithabhra" target="_blank"
+                    rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Abhra Patra. All rights
+                reserved.</span><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
